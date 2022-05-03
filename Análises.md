@@ -1,7 +1,7 @@
 ## 1. Terminologia
 
-* Tabela: tabela nativa/visão no BigQuery
-  * Tabela BD+
+* Tabela: tabela nativa ou visão no BigQuery
+  * Tabela BD+ (dados tratados disponíveis [aqui](https://basedosdados.org/dataset?order_by=score))
   * Tabela derivada
 * Pergunta: pergunta no Metabase (lendo direto uma tabela ou nativa/point and click)
 * Análise: tabela derivada ou pergunta no Metabase
@@ -16,8 +16,8 @@
     * "Não entendo essas 200 tabelas e perguntas aqui, logo prefiro criar uma nova do zero."
 
 * Informações que qualquer analista deveria acessar rapidamente
-  * Metadados análise (nível da observação, tabelas upstream usadas [extraído automaticamente da query])
-  * Usos da análise downstream (Metabase, outras consultas usando a análise)
+  * Metadados da análise
+  * Usos downstream da análise (Metabase, tabelas)
 
 ## 3. Regras
 
@@ -50,6 +50,43 @@
     * `registros_tratada_7_dias`
     * `registros_tratada_12_horas`
     * `registros_tratada_15_minutos`
+
+## Schema de metadados (em desenvolvimento)
+
+### Entidades
+
+* table
+  * project_id
+  * dataset_id
+  * table_id
+  * query
+  * description
+  * observation_level
+  * spatial_coverage
+  * temporal_coverage
+  * upstream_table_ids
+  * organization (virtual)
+  * group (virtual)
+
+* question
+  * question_id
+  * title
+  * description
+  * is_point_click
+  * url
+  * organization
+
+* dashboard
+  * dashboard_id
+  * title
+  * description
+  * url
+  * organization
+
+### Tabelas relacionais
+
+* table_id - question_id
+* dashboard_id - question_id
 
 ## Manual de estilo para SQL
 
