@@ -1,1 +1,64 @@
-Teste
+## 1. Terminologia
+
+* Tabela: tabela nativa/visão no BigQuery
+  * Tabela BD+
+  * Tabela derivada
+* Pergunta: pergunta no Metabase (lendo direto uma tabela ou nativa/point and click)
+* Análise: tabela derivada ou pergunta no Metabase
+
+## 2. Objetivos
+
+* Ter sistema de gestão de análises escalável.
+  * Ferramentas utilizadas: BD+, BigQuery, Metabase
+  * Informações devem ser facilmente buscáveis, compreensíveis, editáveis
+  * Nunca pode acontecer:
+    * Uma edição quebrar análises e painéis downstream.
+    * "Não entendo essas 200 tabelas e perguntas aqui, logo prefiro criar uma nova do zero."
+
+* Informações que qualquer analista deveria acessar rapidamente
+  * Metadados análise (nível da observação, tabelas upstream usadas [extraído automaticamente da query])
+  * Usos da análise downstream (Metabase, outras consultas usando a análise)
+
+## 3. Regras
+
+* Definição/escopo de uma tabela: unidade de observação + tema (e.g. educação, economia)
+* Só criar uma análise nova caso já não exista uma de mesma definição
+* Experimentação e tabelas temporárias devem ser feitas em "ambiente de desenvolvimento"
+* Sempre usar condições `WHERE` durante o desenvolvimento para minimizar custos.
+
+## 4. Fluxo de trabalho
+
+1. Definir tabela ou pergunta
+2. Listar usos downstream
+3. Editar análise
+4. Se necessário, materializar tabela no projeto do cliente.
+5. Se necessário, ajustar usos downstream para não quebrarem.
+6. Atualizar metadados de acordo
+
+## 5. Nomeação de análises
+
+* Usar `<nível da observação>_<tema>_<subtema>`.
+* Para intervalos de algum ponto até hoje, usar o quantidade + unidade. E adicionar o sufixo `_<quantidade>_<unidade>` ao nome.
+  * `<quantidade> é um inteiro
+  * <unidade> é uma entidade temporal:
+    * minutos
+    * horas
+    * dias
+    * meses
+    * anos
+  * Exemplos de sufixo:
+    * `registros_tratada_7_dias`
+    * `registros_tratada_12_horas`
+    * `registros_tratada_15_minutos`
+
+## Manual de estilo para SQL
+
+* Seguir [manual de estilo](https://basedosdados.github.io/mais/style_data/) de dados da BD como um todo.
+* Seguir práticas de otimização de queries. Fontes: [aqui](https://blog.devart.com/how-to-optimize-sql-query.html), [aqui](https://www.analyticsvidhya.com/blog/2021/10/a-detailed-guide-on-sql-query-optimization/#:~:text=SQL%20Query%20optimization%20is%20defined,integral%20part%20of%20any%20application.).
+* Programação em blocos: usar espaços e linhas novas para criar blocos mais visuais.
+
+## FAQ
+
+* Quando adicionar colunas novas vs criar uma tabela nova?
+  * Só criar tabela nova quando fugir do nível da observação ou do tema.
+
