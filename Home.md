@@ -21,3 +21,7 @@ TODO: Criar 1 pagina explicando cada bullet
 - Figma (Comunicação/Website)
 - Prefect (Infra)
 - dbt (Infra)
+
+# Gestão de análises
+
+- [Documentação](https://github.com/basedosdados/.github/wiki/Análises)
