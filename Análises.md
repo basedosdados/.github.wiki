@@ -30,7 +30,9 @@
 
 1. Definir tabela ou pergunta
 2. Listar usos downstream
-3. Editar análise em `basedosdados-projetos.<organização-cliente>.<análise>`
+3. Editar análise
+    * Em projetos para clientes, fazer em `basedosdados-projetos.<organização-cliente>.<análise>`
+    * Em análises internas, fazer em `basedosdados-perguntas.tabelas.<análise>`
 4. Se necessário, materializar tabela no projeto do cliente em `<projeto-do-cliente>.tabelas.<análise>`.
 5. Se necessário, ajustar usos downstream para não quebrarem.
 6. Atualizar metadados de acordo
