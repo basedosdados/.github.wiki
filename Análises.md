@@ -37,7 +37,7 @@
 5. Se necessário, ajustar usos downstream para não quebrarem.
 6. Atualizar metadados de acordo
 
-## 5. Nomeação de análises
+## 5. Nomeação de tabelas
 
 * Usar `<nível da observação>_<tema>_<subtema>`.
   * Exemplos
@@ -56,6 +56,12 @@
     * `registros_tratada_7_dias`
     * `registros_tratada_12_horas`
     * `registros_tratada_15_minutos`
+* Tabelas auxiliares
+    * TO DO
+
+## 6. Nomeação de perguntas
+
+TO DO
 
 ## Schema de metadados (em desenvolvimento)
 
