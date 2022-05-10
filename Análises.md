@@ -24,6 +24,7 @@
 * Definição/escopo de uma tabela: unidade de observação + tema (e.g. educação, economia)
 * Só criar uma análise nova caso já não exista uma de mesma definição
 * Experimentação e tabelas temporárias devem ser feitas em "ambiente de desenvolvimento"
+* Mudanças em perguntas já usadas em paineis devem ser feitas (o máximo possível) direto na pergunta e depois levadas para o painel.
 * Sempre usar condições `WHERE` durante o desenvolvimento para minimizar custos.
 
 ## 4. Fluxo de trabalho
