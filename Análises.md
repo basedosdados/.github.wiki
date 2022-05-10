@@ -100,8 +100,8 @@ TO DO
 
 ### Tabelas relacionais
 
-* table_id - question_id
-* dashboard_id - question_id
+* table_id -> question_id
+* question_id -> dashboard_id
 
 ## Manual de estilo para SQL
 
