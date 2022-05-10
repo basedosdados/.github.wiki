@@ -61,6 +61,8 @@
 
 ## 6. Nomeação de perguntas
 
+* Ter pastas e subpastas no Metabase com nomes iguais ao projeto (interno, cliente, etc).
+
 TO DO
 
 ## Schema de metadados (em desenvolvimento)
