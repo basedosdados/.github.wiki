@@ -8,7 +8,7 @@
 
 ## 2. Objetivos
 
-* Ter sistema de gestão de análises escalável.
+* Ter sistema de gestão de análises escalável e de fácil uso (para analistas e clientes).
   * Ferramentas utilizadas: BD+, BigQuery, Metabase
   * Informações devem ser facilmente buscáveis, compreensíveis, editáveis
   * Nunca pode acontecer:
