@@ -1,13 +1,13 @@
 # Organograma
 
-| Funcional / Produtos | BD Core     | Consultorias | Captação    | Formação    | Comunidade  |
-| -------------------- | ----------- | ------------ | ----------- | ----------- | ----------- |
-| Dados                |             |              |             |             |             |
-| Back-end             |             |              |             |             |             |
-| Front-end            |             |              |             |             |             |
-| Comunicação          |             |              |             |             |             |
+| Funcional / Produtos | BD Core     | Projetos     | Formação    | Comunidade  |
+| -------------------- | ----------- | ------------ | ----------- | ----------- |
+| Dados                |             |              |             |             |
+| Back-end             |             |              |             |             |
+| Front-end            |             |              |             |             |
+| Comunicação          |             |              |             |             |
 
-Outras equipes transversais: administrativo-financeiro, ONG.
+Outras equipes transversais: administrativo-financeiro-RH, captação (comercial e doações), ONG.
 
 ### Princípios
 
