@@ -2,12 +2,30 @@ _Welcome to the wiki!_
 
 TODO: Criar 1 pagina explicando cada bullet
 
+# Organograma
+
+| Funcional / Produtos | BD Core     | Consultorias | Captação    | Formação    | Comunidade  |
+| -------------------- | ----------- | ------------ | ----------- | ----------- | ----------- |
+| Dados                |             |              |             |             |             |
+| Back-end             |             |              |             |             |             |
+| Front-end            |             |              |             |             |             |
+| Comunicação          |             |              |             |             |             |
+
+Outras equipes transversais: administrativo-financeiro, ONG.
+
+### Princípios
+
+* Cada pessoa na BD participa de ao menos uma equipe horizontal e uma vertical.
+* Cada eixo horizontal e vertical tem um(a) gerente.
+* Podem haver reuniões em quaisquer combinações de células. Ex: todos de Dados, todos de uma consultoria específica, etc.
+* Novos membros da BD devem receber três *onboardings*: (1) geral da BD, (2) equipe horizontal, (3) equipe vertical.
+
 # Equipes
-- [CPP - Captação, Projetos e Parcerias](https://github.com/basedosdados/.github/wiki/CPP)
-- [Comunicação](https://github.com/basedosdados/.github/wiki/Comunica%C3%A7%C3%A3o)
 - [Dados](https://github.com/basedosdados/.github/wiki/Dados)
-- [Infra](https://github.com/basedosdados/.github/wiki/Infra)
-- [Website](https://github.com/basedosdados/.github/wiki/Website)
+- [Back-end](https://github.com/basedosdados/.github/wiki/Infra)
+- [Front-end](https://github.com/basedosdados/.github/wiki/Website)
+- [Comunicação](https://github.com/basedosdados/.github/wiki/Comunica%C3%A7%C3%A3o)
+- [CPP - Captação, Projetos e Parcerias](https://github.com/basedosdados/.github/wiki/CPP)
 
 # Ferramentas
 
