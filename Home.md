@@ -1,7 +1,3 @@
-_Welcome to the wiki!_
-
-TODO: Criar 1 pagina explicando cada bullet
-
 # Organograma
 
 | Funcional / Produtos | BD Core     | Consultorias | Captação    | Formação    | Comunidade  |
