@@ -39,3 +39,16 @@ Outras equipes transversais: administrativo-financeiro-RH, captação (comercial
 # Gestão de análises
 
 - [Documentação](https://github.com/basedosdados/.github/wiki/Análises)
+
+# Onboarding de novos membros
+
+### Acessos e credenciais para Dados e Back-end
+
+* Email BD
+* Times GitHub
+* Permissões no Discord
+* IAM no GCP/BigQuery
+* Usuário e API key no CKAN (prod e dev)
+* Metabase
+
+
