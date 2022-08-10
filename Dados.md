@@ -14,9 +14,9 @@
 - Documentação de colaboração
 - etc
 
-## Onboarding específico de Dados
+# Onboarding específico de Dados
 
-### Geral
+## Geral
 
 * Ter credenciais necessárias
     * BigQuery: `basedosdados-dev`, `basedosdados-projetos`, `basedosdados-perguntas`
@@ -28,7 +28,7 @@
 * Criar ou editar uma query no BigQuery, em `basedosdados-projetos` ou `basedosdados-perguntas`.
 * Criar ou editar uma análise no Metabase.
 
-### Extra para engenheiros de dados
+## Extra para engenheiros de dados
 
 * Se familiarizar com as tecnologias: Prefect, dbt, etc.
 * Se familiarizar com o repositório [pipelines](https://github.com/basedosdados/pipelines).
