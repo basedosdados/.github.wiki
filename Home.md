@@ -42,13 +42,10 @@ Outras equipes transversais: administrativo-financeiro-RH, captação (comercial
 
 # Onboarding de novos membros
 
-### Acessos e credenciais para Dados e Back-end
-
 * Email BD
 * Times GitHub
 * Permissões no Discord
-* IAM no GCP/BigQuery
-* Usuário e API key no CKAN (prod e dev)
 * Metabase
 
+Ver também onboardings específicos de cada equipe, para além do geral da BD.
 
