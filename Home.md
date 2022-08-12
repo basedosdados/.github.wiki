@@ -1,6 +1,6 @@
 # Organograma
 
-| Funcional / Produtos | [BD Core](https://github.com/basedosdados/.github/wiki#organograma)     | Projetos     | Formação    | Comunidade  |
+| Funcional / Produtos | [BD Core](https://github.com/basedosdados/.github/wiki/BD-Core)     | Projetos     | Formação    | Comunidade  |
 | -------------------- | ----------- | ------------ | ----------- | ----------- |
 | Dados                | Laura, Gustavo            | Lucas, Ingrid, Laura | Gustavo | Gustavo, Laura |
 | Back-end             |             |              |             |             |
