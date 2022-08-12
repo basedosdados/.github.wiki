@@ -1,6 +1,6 @@
-|                      | Mecanismo de busca     | Data lake     | Pacotes    | Documentação  |
-| -------------------- | ----------- | ------------ | ----------- | ----------- |
-| Dados                |             |              |             |             |
-| Back-end             |             |              |             |             |
-| Front-end            |             |              |             |             |
-| Comunicação          |             |              |             |             |
+|                      | Mecanismo de busca     | Data lake     | Pacotes    | Documentação  | Espaço de Usuário | 
+| -------------------- | ----------- | ------------ | ----------- | ----------- | ----------- |
+| Dados                |             |              |             |             |             |
+| Back-end             |             |              |             |             |             |
+| Front-end            |             |              |             |             |             |
+| Comunicação          |             |              |             |             |             |
