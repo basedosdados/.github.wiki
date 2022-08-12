@@ -4,8 +4,8 @@
 | -------------------- | ----------- | ------------ | ----------- | ----------- |
 | Dados                |             |              |             |             |
 | Back-end             |             |              |             |             |
-| Front-end            |             |              |             |             |
-| Comunicação          |             |              |             |             |
+| Front-end            |    Nay      |   Nay        |             |             |
+| Comunicação          | Gio e Nay   |   Gio e Nay  | Gio         | Gio         |
 
 Outras equipes transversais: administrativo-financeiro-RH, captação (comercial e doações), ONG.
 
