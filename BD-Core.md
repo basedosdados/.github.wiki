@@ -1,3 +1,9 @@
+## O que é o BD Core?
+
+É a Base dos Dados enquanto plataforma para usuários.
+
+## Atribuições
+
 |                      | Mecanismo de busca | Data lake              | Pacotes     | Documentação | Espaço de Usuário | 
 | -------------------- | ------------------ | ------------           | ----------- | ------------ | ----------- |
 | Dados                | Manter metadados   | Subir e manter tabelas |             | Manual de estilo + Como subir dados      |             |
