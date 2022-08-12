@@ -9,3 +9,8 @@
 | Dados                | Manter metadados   | Subir e manter tabelas |             | Manual de estilo + Como subir dados      |             |
 | Back-end             | Manter schema de metadados (lidar com CKAN/Solr) | Manter infra de `pipelines` (prefect, dbt, k8s, etc) | Manter e aprimorar pacotes | Como colaborar + Documentar pacotes | _Manter a infra necessária_ |
 | Front-end            | Lógica e disposição de metadados e filtros |              |             | _Como colaborar_ | UX |
+
+## Como gerenciar?
+
+* Atribuir essas células a pessoas do vertical de BD Core no [organograma geral](https://github.com/basedosdados/.github/wiki#organograma).
+* Idealmente, para cada horizontal, ter pessoas dedicadas exclusivamente à BD Core.
