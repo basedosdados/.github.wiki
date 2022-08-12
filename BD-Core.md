@@ -2,7 +2,7 @@
 
 É a Base dos Dados enquanto plataforma para usuários.
 
-## Atribuições
+## Componentes
 
 |                      | Mecanismo de busca | Data lake              | Pacotes     | Documentação | Espaço de Usuário | 
 | -------------------- | ------------------ | ------------           | ----------- | ------------ | ----------- |
