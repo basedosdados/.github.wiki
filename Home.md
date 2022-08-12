@@ -1,8 +1,8 @@
 # Organograma
 
-| Funcional / Produtos | BD Core     | Projetos     | Formação    | Comunidade  |
+| Funcional / Produtos | [BD Core](https://github.com/basedosdados/.github/wiki#organograma)     | Projetos     | Formação    | Comunidade  |
 | -------------------- | ----------- | ------------ | ----------- | ----------- |
-| Dados                |             |              |             |             |
+| Dados                | Laura, Gustavo            | Lucas, Ingrid, Laura | Gustavo | Gustavo, Laura |
 | Back-end             |             |              |             |             |
 | Front-end            |    Nay      |   Nay        |             |             |
 | Comunicação          | Gio e Nay   |   Gio e Nay  | Gio         | Gio         |
