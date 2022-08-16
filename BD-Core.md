@@ -8,12 +8,19 @@
 | -------------------- | ------------------ | ------------           | ----------- | ------------ | ----------- |
 | Dados                | Manter metadados   | Subir e manter tabelas |             | Manual de estilo + Como subir dados      |             |
 | Back-end             | Manter schema de metadados (lidar com CKAN/Solr) |   |  Manter e aprimorar pacotes | Como colaborar + Documentar pacotes  | Manter back-end da plataforma
-| Infra               | Manter infra (CKAN, AWS->k8s) | Manter infra de `pipelines` (prefect, dbt, k8s) |  | Como colaborar + Como testar + Documentar | _Manter a infra necessária_ |
+| Infra               | Manter infra (CKAN, AWS->k8s) | Manter infra de `pipelines` (prefect, dbt, k8s) |  | Como colaborar + Como testar + Documentar | Manter a infra necessária |
 | Front-end            | Lógica e disposição de metadados e filtros |              |             | _Como colaborar_ | UX |
 
 ## Rituais
 
 * Reunião semanal terças-feiras às 19h no Discord.
+
+## Responsáveis
+
+- Dados: @lauris, @gus, @mauricio
+- Back-end: hoje ninguém alocado apenas para isso, está com @lucas -> ideia: @mauricio
+- Infra: @gui
+- Front-end: @lessa, @nay
 
 ## Como gerenciar?
 
