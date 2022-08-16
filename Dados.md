@@ -12,7 +12,7 @@
 
 ## Links importantes
 
-- Documentação de colaboração
+- [Documentação de colaboração](https://basedosdados.github.io/mais/colab_data/)
 - etc
 
 # Onboarding específico de Dados
