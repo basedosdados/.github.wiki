@@ -8,7 +8,7 @@
 
 ## Rotinas
 
-- Reunião semanal toda terça, 18h - [Pauta e Notas]()
+- Reunião semanal toda terça, 18h - [Pauta e Notas](https://docs.google.com/document/d/1V3iE_L7WscUCsIj-PGGz2Zz7ydmCVoE6DEHHQlVEe-k/edit#)
 
 ## Links importantes
 
