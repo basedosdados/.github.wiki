@@ -4,7 +4,7 @@
 | -------------------- | ----------- | ------------ | ----------- | ----------- |
 | Dados                | Laura, Gustavo            | Lucas, Ingrid, Laura | Gustavo | Gustavo, Laura |
 | Back-end             |             |              |             |             |
-| Front-end            |    Nay      |   Nay        |             |             |
+| Front-end            | Lessa e Nay | Lessa e Nay  |             |             |
 | Comunicação          | Gio e Nay   |   Gio e Nay  | Gio         | Gio         |
 
 Outras equipes transversais: administrativo-financeiro-RH, captação (comercial e doações), ONG.
