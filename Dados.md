@@ -2,8 +2,9 @@
 
 ## Pessoal
 
-- Pessoa 1: horizontal Dados, vertical BD Core
-- Pessoa 2: horizontal Dados, vertical projeto Lemann
+- Gustavo: BD Core
+- Ingrid: Projeto Lemann
+- Lucas: Projeto Lemann
 
 ## Rotinas
 
