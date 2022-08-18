@@ -35,9 +35,9 @@
 * Se familiarizar com o repositório [pipelines](https://github.com/basedosdados/pipelines).
 
 ## Para adicionar depois:
-- Explicar melhor o que é o ambiente de staging e prod.
-- Explicar o que é particionamento: 
- - Adicionar melhores práticas e exemplos
- - Linkar documentação oficial do BQ. 
-- Subir metadados para o site.
-- Dicas gerais de como corrigir PR.
+* Explicar melhor o que é o ambiente de staging e prod.
+* Explicar o que é particionamento: 
+     * Adicionar melhores práticas e exemplos
+     * Linkar documentação oficial do BQ. 
+* Subir metadados para o site.
+* Dicas gerais de como corrigir PR.
