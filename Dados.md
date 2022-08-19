@@ -20,10 +20,21 @@
 
 ## Geral
 
-* Ter credenciais necessárias
-    * BigQuery: `basedosdados-dev`, `basedosdados-projetos`, `basedosdados-perguntas`
-    * Usuários criados no CKAN em `prod` e `staging`, ambos [admin](https://github.com/basedosdados/website#4-como-adicionarpromover-usu%C3%A1rios-a-sysadmin-no-ckan). Pedir para pessoas com acesso à máquina de `prod` e `staging` tornar os usuários admin.
-    * Arquivo `.toml` configurado apontando para o CKAN de `staging`.
+**Credenciais necessárias**:
+
+Para colocar a mão na massa algumas credenciais são necessárias, são elas:
+
+* E-mail Institucional.
+* Acesso ao Github.
+* Acesso ao Metabase.
+* Acesso ao Drive.
+* Acesso ao Sudo (Discord).
+* Acesso aos projetos no BigQuery: `basedosdados-dev`, `basedosdados-projetos`, `basedosdados-perguntas`.
+* Usuários criados no CKAN em `prod` e `staging`, ambos [admin](https://github.com/basedosdados/website#4-como-adicionarpromover-usu%C3%A1rios-a-sysadmin-no-ckan). Pedir para pessoas com acesso à máquina de `prod` e `staging` tornar os usuários admin.
+
+## Dicas gerais (melhorar depois)
+
+* Arquivo `.toml` configurado apontando para o CKAN de `staging`.
 * Ler [documentação de colaboração de dados](https://basedosdados.github.io/mais/colab_data/).
 * Indexar um conjunto e recursos no mecanismo de busca.
 * Subir, editar, ou atualizar uma tabela BD+.
