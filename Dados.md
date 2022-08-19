@@ -45,15 +45,34 @@
 ## O que é o ambiente staging e o ambiente prod?
 
 
-## Dicas gerais de como corrigir PR
+## Como fazer code review.
+
+A revisão de bases antes da aprovação é uma das atividades mais simples e importantes no fluxo de dados. Hoje ela é dividida em alguns passos.
+
+**Passo 1. Tabela de Arquitetura**:
+
+É pela tabela de arquitetura que **começamos o processo de limpeza** da base e é por lá também que **começamos o processo de correção**. Fazemos isso basicamente por 2 principais motivos:
+
+1. Tentamos o máximo possível fazer com que os dados limpos estejam exatamente iguais ao formato encontrado no BigQuery e para isso acontecer a arquitetura já precisa estar no formato correto.
+
+2. Algumas tabelas podem demorar mais de 4 horas para rodar ou ter mais de 100 colunas (ou os dois), entre outras coisas. 
+
+**Passo 2. BigQuery**:
+
+Depois de estar tudo certo na tabela de arquitetura, passamos para o BigQuery. Muitas vezes o nome, ordem, tipo, unidade de medida etc, podem estar corretos na arquitetura, mas por algum motivo os dados não subiram no BigQuery ou faltou o famigerado e esquecido `table publish`, entre outras questões que só podemos conferir via BigQuery.
+
+**Passo 3. Pull Request**:
+
 A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_config`
 
-* dataset_config: 
-     * Todos os campos do `dataset_config` estão preenchidos?
-     * Nome do Conjunto está padronizado no formato: Nome Extenso(Sigla)?
-     * A descrição deve estar clara para um usuário leigo
-     * Verifique se spacial_coverage está preenchido corretamente. 
-          Se a cobertura for o Brasil: `sa.br`
+* `dataset_config`: 
+     * Verificar se todos os campos do `dataset_config.yaml` estão preenchidos, nenhum dos campos desse arquivo podem ficar vazios. A única exceção é o `metadata_modified`, que é vazio quando a base é nova no datalake. 
+     * Verificar se o nome do conjunto está padronizado de acordo com o nosso [Manual de estilo](https://basedosdados.github.io/mais/style_data/) ? 
+     * Verificar se a descrição estar clara para um usuário leigo.
 
-* table_config: 
+
+* `table_config`: 
      * Verifique se os tipos do bigquery estão coerentes
+     * Verifique se spacial_coverage está preenchido corretamente.
+     * Quase todos os campos são de preenchimento obrigatório. 
+     * Se tratando de **metadados de colunas** os campos que podem ficar vazios quando necessário são: `directory_column`, `measurement_unit` e `observations`. 
