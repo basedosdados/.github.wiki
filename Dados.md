@@ -32,6 +32,20 @@ Para colocar a mão na massa algumas credenciais são necessárias, são elas:
 * Acesso aos projetos no BigQuery: `basedosdados-dev`, `basedosdados-projetos`, `basedosdados-perguntas`.
 * Usuários criados no CKAN em `prod` e `staging`, ambos [admin](https://github.com/basedosdados/website#4-como-adicionarpromover-usu%C3%A1rios-a-sysadmin-no-ckan). Pedir para pessoas com acesso à máquina de `prod` e `staging` tornar os usuários admin.
 
+**Ambientes importantes**:
+
+1. Github.
+
+- Repositório [/mais](https://github.com/basedosdados/mais) : aqui é onde fica nossa pasta [/bases](https://github.com/basedosdados/mais/tree/master/bases). É para essa pasta que mandamos os novos conjuntos de dados e através dela que atualizamos os conjuntos que já existem. 
+
+- Repositório [/analises](https://github.com/basedosdados/analises): onde mora todos os códigos e links que utilizamos para fazer visualizações e análises de modo geral.
+
+Repositório [/pipelines](https://github.com/basedosdados/pipelines): é por esse repositório que atualizamos os conjuntos de dados que precisam de atualização diária, mensal, trimestral e etc.
+
+Repositório [/queries](https://github.com/basedosdados/queries): é por esse repositório que fazemos os modelos com DBT.
+
+- Project de [/Dados](https://github.com/orgs/basedosdados/projects/5): esse projeto é o nosso principal gerenciador de tarefas, nos ajuda a acompanhar e organizar melhor nossas issues, PRs, testes, novos projetos e etc.
+
 ## Dicas gerais (melhorar depois)
 
 * Arquivo `.toml` configurado apontando para o CKAN de `staging`.
