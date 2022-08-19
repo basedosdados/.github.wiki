@@ -49,10 +49,10 @@
 A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_config`
 
 * dataset_config: 
-     ** Todos os campos do `dataset_config` estão preenchidos?
-     ** Nome do Conjunto está padronizado no formato: Nome Extenso(Sigla)?
-     ** A descrição deve estar clara para um usuário leigo
-     ** Verifique se spacial_coverage está preenchido corretamente. 
+     * Todos os campos do `dataset_config` estão preenchidos?
+     * Nome do Conjunto está padronizado no formato: Nome Extenso(Sigla)?
+     * A descrição deve estar clara para um usuário leigo
+     * Verifique se spacial_coverage está preenchido corretamente. 
           Exemplo:
           > spatial_coverage:
           >    - sa.br
