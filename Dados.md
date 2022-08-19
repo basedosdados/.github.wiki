@@ -53,9 +53,7 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
      * Nome do Conjunto está padronizado no formato: Nome Extenso(Sigla)?
      * A descrição deve estar clara para um usuário leigo
      * Verifique se spacial_coverage está preenchido corretamente. 
-          Exemplo:
-          `spatial_coverage:
-               - sa.br`
+          Se a cobertura for o Brasil: `sa.br`
 
 * table_config: 
-* Verifique se os tipos do bigquery estão coerentes
+     * Verifique se os tipos do bigquery estão coerentes
