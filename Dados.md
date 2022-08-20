@@ -5,6 +5,7 @@
 - [Gustavo Alcantara](https://github.com/gustavoalcantara): BD Core
 - [Ingrid de Sales Rabelo](https://github.com/IngridSRabelo): Projeto Lemann
 - [Lucas Moreira](https://github.com/lucasnascm) : Projeto Lemann
+- [Laura Amaral](https://github.com/laura-l-amaral) : Gestão da área
 
 ## Reuniões:
 
