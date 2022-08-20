@@ -17,7 +17,7 @@ Toda terça-feira, 18 horas. Tem o objetivo fazer informes e definir metas seman
 
 ## Geral
 
-**Credenciais necessárias** :closed_lock_with_key: :
+**Credenciais necessárias**:
 
 Para colocar a mão na massa algumas credenciais são necessárias, são elas:
 
