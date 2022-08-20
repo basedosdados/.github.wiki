@@ -1,26 +1,23 @@
 # Sobre
 
-## Pessoal
+## Time:
 
-- Gustavo: BD Core
-- Ingrid: Projeto Lemann
-- Lucas: Projeto Lemann
+- [Gustavo Alcantara](https://github.com/gustavoalcantara): BD Core
+- [Ingrid de Sales Rabelo](https://github.com/IngridSRabelo): Projeto Lemann
+- [Lucas Moreira](https://github.com/lucasnascm) : Projeto Lemann
 
-## Rotinas
+## Reuniões:
 
-- Terça 18h - Reunião semanal- [Pauta e Notas](https://docs.google.com/document/d/1V3iE_L7WscUCsIj-PGGz2Zz7ydmCVoE6DEHHQlVEe-k/edit#)
-- Segunda, Quarta e Quinta - Daily (Reuniões mais curtas para acompanhar o andamento de atividade e tirar bloqueios)
+- Reunião semanal:  
+Toda terça-feira, 18 horas. Tem o objetivo fazer informes e definir metas semanais. [Ata](https://docs.google.com/document/d/1V3iE_L7WscUCsIj-PGGz2Zz7ydmCVoE6DEHHQlVEe-k/edit#)
 
-## Links importantes
-
-- [Documentação de colaboração](https://basedosdados.github.io/mais/colab_data/)
-- [Página open API da BD](https://basedosdados.org/openapi)
+- Daily: Segunda, Quarta e Quinta. Reuniões mais curtas para acompanhar o andamento de atividade e tirar bloqueios.
 
 # Onboarding específico de Dados
 
 ## Geral
 
-**Credenciais necessárias**:
+**Credenciais necessárias** :closed_lock_with_key: :
 
 Para colocar a mão na massa algumas credenciais são necessárias, são elas:
 
@@ -34,7 +31,7 @@ Para colocar a mão na massa algumas credenciais são necessárias, são elas:
 
 **Ambientes importantes**:
 
-1. Github.
+1. Github
 
 - Repositório [/mais](https://github.com/basedosdados/mais) : aqui é onde fica nossa pasta [/bases](https://github.com/basedosdados/mais/tree/master/bases). É para essa pasta que mandamos os novos conjuntos de dados e através dela que atualizamos os conjuntos que já existem. 
 
@@ -45,6 +42,14 @@ Repositório [/pipelines](https://github.com/basedosdados/pipelines): é por ess
 Repositório [/queries](https://github.com/basedosdados/queries): é por esse repositório que fazemos os modelos com DBT.
 
 - Project de [/Dados](https://github.com/orgs/basedosdados/projects/5): esse projeto é o nosso principal gerenciador de tarefas, nos ajuda a acompanhar e organizar melhor nossas issues, PRs, testes, novos projetos e etc.
+
+2. Drive
+
+A pasta [Dados](https://drive.google.com/drive/u/0/folders/1GuijGBtDSt1ia42p_LeKc8u1c0mb-AsF), além das tabelas templates que ficam na subpasta `/Conjuntos`, também funciona como gerenciador de arquivos.
+
+3. API da BD
+
+- Nossa [API](https://basedosdados.org/openapi) deve ser ponto focal para time de analistas e de engenheiros de dados.
 
 ## Dicas gerais (melhorar depois)
 
@@ -66,6 +71,9 @@ Repositório [/queries](https://github.com/basedosdados/queries): é por esse re
      * Adicionar melhores práticas e exemplos
      * Linkar documentação oficial do BQ. 
 * Subir metadados para o site.
+
+
+
 
 ## O que é o ambiente staging e o ambiente prod?
 
@@ -101,3 +109,16 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
      * Verifique se spacial_coverage está preenchido corretamente.
      * Quase todos os campos são de preenchimento obrigatório. 
      * Se tratando de **metadados de colunas** os campos que podem ficar vazios quando necessário são: `directory_column`, `measurement_unit` e `observations`. 
+
+
+
+## Links importantes
+
+- [Colaboração de dados](https://basedosdados.github.io/mais/colab_data/)
+
+Toda documentação referente a colaboração interna e externa. De como
+estruturar e subir dados na BD.
+
+- [Infraestrutura](https://basedosdados.github.io/mais/colab_infrastructure/):
+
+Toda documentação de infraestrutura, sobretudo pacotes e pipelines.
