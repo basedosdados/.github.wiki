@@ -1,4 +1,4 @@
-# Sobre
+# Onboarding específico de Dados
 
 ## Time:
 
@@ -8,16 +8,15 @@
 
 ## Reuniões:
 
-- Reunião semanal:  
-Toda terça-feira, 18 horas. Tem o objetivo fazer informes e definir metas semanais. [Ata](https://docs.google.com/document/d/1V3iE_L7WscUCsIj-PGGz2Zz7ydmCVoE6DEHHQlVEe-k/edit#)
+- Reunião semanal: Toda terça-feira, 18 horas. Tem o objetivo fazer informes e definir metas semanais. Ata disponível [aqui].(https://docs.google.com/document/d/1V3iE_L7WscUCsIj-PGGz2Zz7ydmCVoE6DEHHQlVEe-k/edit#)
 
 - Daily: Segunda, Quarta e Quinta. Reuniões mais curtas para acompanhar o andamento de atividade e tirar bloqueios.
 
-# Onboarding específico de Dados
+- Check-ins: acontecem uma vez por semana, de forma individual, de acordo com a disponibilidade do analista.
 
-## Geral
+- Reunião Geral: Reunião geral da BD, acontece uma vez por mês com todas as áreas.
 
-**Credenciais necessárias**:
+## Credenciais necessárias:
 
 Para colocar a mão na massa algumas credenciais são necessárias, são elas:
 
@@ -29,56 +28,29 @@ Para colocar a mão na massa algumas credenciais são necessárias, são elas:
 * Acesso aos projetos no BigQuery: `basedosdados-dev`, `basedosdados-projetos`, `basedosdados-perguntas`.
 * Usuários criados no CKAN em `prod` e `staging`, ambos [admin](https://github.com/basedosdados/website#4-como-adicionarpromover-usu%C3%A1rios-a-sysadmin-no-ckan). Pedir para pessoas com acesso à máquina de `prod` e `staging` tornar os usuários admin.
 
-**Ambientes importantes**:
+## Ambientes importantes:
 
-1. Github
+### Github:
 
 - Repositório [/mais](https://github.com/basedosdados/mais) : aqui é onde fica nossa pasta [/bases](https://github.com/basedosdados/mais/tree/master/bases). É para essa pasta que mandamos os novos conjuntos de dados e através dela que atualizamos os conjuntos que já existem. 
 
 - Repositório [/analises](https://github.com/basedosdados/analises): onde mora todos os códigos e links que utilizamos para fazer visualizações e análises de modo geral.
 
-Repositório [/pipelines](https://github.com/basedosdados/pipelines): é por esse repositório que atualizamos os conjuntos de dados que precisam de atualização diária, mensal, trimestral e etc.
+- Repositório [/pipelines](https://github.com/basedosdados/pipelines): é por esse repositório que atualizamos os conjuntos de dados que precisam de atualização diária, mensal, trimestral e etc.
 
-Repositório [/queries](https://github.com/basedosdados/queries): é por esse repositório que fazemos os modelos com DBT.
+- Repositório [/queries](https://github.com/basedosdados/queries): é por esse repositório que fazemos os modelos com DBT.
 
 - Project de [/Dados](https://github.com/orgs/basedosdados/projects/5): esse projeto é o nosso principal gerenciador de tarefas, nos ajuda a acompanhar e organizar melhor nossas issues, PRs, testes, novos projetos e etc.
 
-2. Drive
+### Drive:
 
 A pasta [Dados](https://drive.google.com/drive/u/0/folders/1GuijGBtDSt1ia42p_LeKc8u1c0mb-AsF), além das tabelas templates que ficam na subpasta `/Conjuntos`, também funciona como gerenciador de arquivos.
 
-3. API da BD
+### API da BD:
 
 - Nossa [API](https://basedosdados.org/openapi) deve ser ponto focal para time de analistas e de engenheiros de dados.
 
-## Dicas gerais (melhorar depois)
-
-* Arquivo `.toml` configurado apontando para o CKAN de `staging`.
-* Ler [documentação de colaboração de dados](https://basedosdados.github.io/mais/colab_data/).
-* Indexar um conjunto e recursos no mecanismo de busca.
-* Subir, editar, ou atualizar uma tabela BD+.
-* Criar ou editar uma query no BigQuery, em `basedosdados-projetos` ou `basedosdados-perguntas`.
-* Criar ou editar uma análise no Metabase.
-
-## Extra para engenheiros de dados
-
-* Se familiarizar com as tecnologias: Prefect, dbt, etc.
-* Se familiarizar com o repositório [pipelines](https://github.com/basedosdados/pipelines).
-
-## Para adicionar depois:
-* Explicar melhor o que é o ambiente de staging e prod.
-* Explicar o que é particionamento: 
-     * Adicionar melhores práticas e exemplos
-     * Linkar documentação oficial do BQ. 
-* Subir metadados para o site.
-
-
-
-
-## O que é o ambiente staging e o ambiente prod?
-
-
-## Como fazer code review.
+## Como fazer code review
 
 A revisão de bases antes da aprovação é uma das atividades mais simples e importantes no fluxo de dados. Hoje ela é dividida em alguns passos.
 
@@ -105,10 +77,38 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
 
 
 * `table_config`: 
-     * Verifique se os tipos do bigquery estão coerentes
      * Verifique se spacial_coverage está preenchido corretamente.
      * Quase todos os campos são de preenchimento obrigatório. 
      * Se tratando de **metadados de colunas** os campos que podem ficar vazios quando necessário são: `directory_column`, `measurement_unit` e `observations`. 
+
+* `publish.sql`:
+     * Verifique se os tipos estão corretos.
+
+## Dicas gerais (melhorar depois)
+
+* Arquivo `.toml` configurado apontando para o CKAN de `staging`.
+* Indexar um conjunto e recursos no mecanismo de busca.
+* Subir, editar, ou atualizar uma tabela BD+.
+* Criar ou editar uma query no BigQuery, em `basedosdados-projetos` ou `basedosdados-perguntas`.
+* Criar ou editar uma análise no Metabase.
+
+## Extra para engenheiros de dados
+
+* Se familiarizar com as tecnologias: Prefect, dbt, etc.
+* Se familiarizar com o repositório [pipelines](https://github.com/basedosdados/pipelines).
+
+## Para adicionar depois:
+* Explicar melhor o que é o ambiente de staging e prod.
+* Explicar o que é particionamento: 
+     * Adicionar melhores práticas e exemplos
+     * Linkar documentação oficial do BQ. 
+* Subir metadados para o site.
+* Diferenã entre table create e metadata create
+
+## O que é o ambiente staging e o ambiente prod?
+
+
+
 
 
 
