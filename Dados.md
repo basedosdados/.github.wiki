@@ -103,14 +103,7 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
      * Adicionar melhores práticas e exemplos
      * Linkar documentação oficial do BQ. 
 * Subir metadados para o site.
-* Diferenã entre table create e metadata create
-
-## O que é o ambiente staging e o ambiente prod?
-
-
-
-
-
+* Diferença entre table create e metadata create.
 
 ## Links importantes
 
