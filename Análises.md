@@ -40,11 +40,11 @@
 
 ## 5. Nomeação de tabelas
 
-* Usar `<nível da observação>_<tema>_<subtema>`.
+* Usar `<tema>_<subtema>_<nível da observação>`.
   * Exemplos
-    * `municipio_ano_economia_inflacao`
-    * `uf_ano_educacao_aprendizagem`
-    * `mes_sobrevida_financeira_bd`
+    * `economia_inflacao_ano_municipio`
+    * `educacao_aprendizagem_ano_uf`
+    * `sobrevida_financeira_bd_mes`
 * Para intervalos de algum ponto até hoje, usar o quantidade + unidade. E adicionar o sufixo `_<quantidade>_<unidade>` ao nome. (ver [documentação da SMTR-Rio](https://github.com/RJ-SMTR/maestro/wiki/Ontologia-de-nomea%C3%A7%C3%A3o-Datasets-e-Tabelas#2-tabelas-com-filtros-temporais-devem-ter-o-filtro-no-nome))
   * `<quantidade>` é um inteiro
   * `<unidade>` é uma entidade temporal:
