@@ -88,9 +88,9 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
 
 ### **O que é particionamento e qual seu objetivo ?**
 
-De forma resumida, particionar uma tabela é dividi-la em vários blocos/partes. O objetivo central é diminuir os custos financeiros e aumentar a perfomance, visto que, quanto maior o volume de dados, consequentemente será maior o custo de armazenamento e consulta. 
+De forma resumida, particionar uma tabela é dividi-la em vários blocos/partes. O objetivo central é diminuir os custos financeiros e aumentar a performance, visto que, quanto maior o volume de dados, consequentemente será maior o custo de armazenamento e consulta. 
 
-A redução de custos e o aumento de perfomance acontece, principalmente, porque a partição permite a reorganização do conjunto de dados em pequenos **blocos agrupados**. Na prática, realizando o particionamento, é possível evitar que uma consulta percorra toda a tabela só para trazer um pequeno recorte de dados.   
+A redução de custos e o aumento de performance acontece, principalmente, porque a partição permite a reorganização do conjunto de dados em pequenos **blocos agrupados**. Na prática, realizando o particionamento, é possível evitar que uma consulta percorra toda a tabela só para trazer um pequeno recorte de dados.   
 
 Um exemplo prático da nossa querida RAIS:
 
@@ -109,7 +109,6 @@ Aqui, filtramos pelas colunas particionadas `ano` e `sigla_uf`. Dessa forma, o B
 ### **Quando particionar uma tabela?**
 
 A primeira pergunta que surge quando se trata de particionamento é: _a partir de qual quantidade de linhas uma tabela deve ser particionada?_ A documentação do [GCP ](https://cloud.google.com/bigquery/docs/partitioned-tables?hl=pt-br) não define uma quantidade _x_ ou _y_  de linhas que deve ser particionada. O ideal é que todas as tabelas sejam particionadas, com poucas exceções. Por exemplo, tabelas com até 1.000 linhas, que não receberão mais ingestão de dados, não tem um custo de armazenamento e processamento altos e, portanto, não há necessidade de serem particionadas.
-
 
 ### **Como particionar uma tabela?**
 
