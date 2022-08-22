@@ -74,7 +74,7 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
 * `dataset_config`: 
      * Verificar se todos os campos do `dataset_config.yaml` estão preenchidos, nenhum dos campos desse arquivo podem ficar vazios. A única exceção é o `metadata_modified`, que é vazio quando a base é nova no datalake. 
      * Verificar se o nome do conjunto está padronizado de acordo com o nosso [Manual de estilo](https://basedosdados.github.io/mais/style_data/) ? 
-     * Verificar se a descrição estar clara para um usuário leigo.
+     * Verificar se a descrição está clara para um usuário leigo.
 
 
 * `table_config`: 
@@ -88,7 +88,7 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
 
 ### **O que é particionamento e qual seu objetivo ?**
 
-De forma resumida, particionar uma tabela é dividi-la em vários blocos/partes. O objetivo central é diminuir o custos financeiros e aumentar a perfomance, visto que, quanto maior o volume de dados, consequentemente será maior o custo de armazenamento e consulta. 
+De forma resumida, particionar uma tabela é dividi-la em vários blocos/partes. O objetivo central é diminuir os custos financeiros e aumentar a perfomance, visto que, quanto maior o volume de dados, consequentemente será maior o custo de armazenamento e consulta. 
 
 A redução de custos e o aumento de perfomance acontece, principalmente, porque a partição permite a reorganização do conjunto de dados em pequenos **blocos agrupados**. Na prática, realizando o particionamento, é possível evitar que uma consulta percorra toda a tabela só para trazer um pequeno recorte de dados.   
 
