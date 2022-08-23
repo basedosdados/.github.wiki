@@ -41,6 +41,7 @@
 ## 5. Nomeação de tabelas
 
 * Usar `<tema>_<subtema>_<nível da observação>`.
+* Caso tenha mais de um campo para nível de observação ordenar por ordem alfabética
   * Exemplos
     * `economia_inflacao_ano_municipio`
     * `educacao_aprendizagem_ano_uf`
