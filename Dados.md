@@ -182,9 +182,10 @@ OPTIONS (Description='Descrição da tabela')
 * Se familiarizar com o repositório [pipelines](https://github.com/basedosdados/pipelines).
 
 ## Para adicionar depois:
-* Explicar melhor o que é o ambiente de staging e prod.
-* Subir metadados para o site.
-* Diferença entre table create e metadata create.
+* Explicar melhor o que é o ambiente de staging e prod. Responsável - [Mauricio](https://github.com/mfagundes).
+* Subir metadados para o site 
+. Responsável -  [Mauricio](https://github.com/mfagundes).
+* Diferença entre table create e metadata create. Responsável - [Crislane](https://github.com/crislanealves).
 
 ## Links importantes
 
