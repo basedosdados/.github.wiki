@@ -1,11 +1,12 @@
 # Organograma
 
 | Funcional / Produtos | [BD Core](https://github.com/basedosdados/.github/wiki/BD-Core)     | Projetos     | Formação    | Comunidade  |
-| -------------------- | ----------- | ------------ | ----------- | ----------- |
-| Dados                | Laura, Gustavo            | Lucas, Ingrid, Laura | Gustavo | Gustavo, Laura |
-| Back-end             |             |              |             |             |
-| Front-end            | Lessa e Nay | Lessa e Nay  |             |             |
-| Comunicação          | Gio e Nay   |   Gio e Nay  | Gio         | Gio         |
+| -------------------- | -----------    | ------------ | ----------- | ----------- |
+| Engenharia de Dados  | Lucas R., Mauricio | | | |
+| Analytics            | Laura, Gustavo | Lucas M., Ingrid, Laura | Gustavo | Gustavo |
+| Infraestrutura       | Lucas, Guilherme |              |             |             |
+| Front-end            | Lessa e Nay    | Lessa e Nay  |             |             |
+| Comunicação          | Gio e Nay      |   Gio e Nay  | Gio         | Gio         |
 
 Outras equipes transversais: administrativo-financeiro-RH, captação (comercial e doações), ONG.
 
