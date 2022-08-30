@@ -4,7 +4,7 @@
 | -------------------- | -----------    | ------------ | ----------- | ----------- |
 | Engenharia de Dados  | Lucas R., Mauricio | Lucas R. | | |
 | Analytics            | Laura, Gustavo | Lucas M., Ingrid, Laura | Gustavo | Gustavo |
-| Infraestrutura       | Lucas, Guilherme |              |             |             |
+| Infraestrutura & Back-end       | Lucas, Guilherme |              |             |             |
 | Front-end            | Lessa e Nay    | Lessa e Nay  |             |             |
 | Comunicação          | Gio e Nay      |   Gio e Nay  | Gio         | Gio         |
 
