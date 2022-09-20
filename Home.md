@@ -2,7 +2,7 @@
 
 | Funcional / Produtos | [BD Core](https://github.com/basedosdados/.github/wiki/BD-Core)     | Projetos     | Formação    | Comunidade  |
 | -------------------- | -----------    | ------------ | ----------- | ----------- |
-| Analytics            | Laura, Gustavo | Lucas M., Ingrid, Laura | Gustavo | Gustavo |
+| Analytics            | Laura, Gustavo, Arthur | Lucas M., Ingrid, Laura, Gabi | Gustavo | Gustavo |
 | Engenharia de Dados  | Lucas R., Mauricio | Lucas R. | | |
 | Infraestrutura & Back-end       | Lucas, Guilherme |              |             |             |
 | Front-end            | Lessa e Nay    | Lessa e Nay  |             |             |
