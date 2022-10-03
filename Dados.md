@@ -177,17 +177,6 @@ OPTIONS (Description='Descrição da tabela')
 * Criar ou editar uma query no BigQuery, em `basedosdados-projetos` ou `basedosdados-perguntas`.
 * Criar ou editar uma análise no Metabase.
 
-## Extra para engenheiros de dados
-
-* Se familiarizar com as tecnologias: Prefect, dbt, etc.
-* Se familiarizar com o repositório [pipelines](https://github.com/basedosdados/pipelines).
-
-## Para adicionar depois:
-* Explicar melhor o que é o ambiente de staging e prod. Responsável - [Mauricio](https://github.com/mfagundes).
-* Subir metadados para o site 
-. Responsável -  [Mauricio](https://github.com/mfagundes).
-* Diferença entre table create e metadata create. Responsável - [Crislane](https://github.com/crislanealves).
-
 ## Links importantes
 
 - [Colaboração de dados](https://basedosdados.github.io/mais/colab_data/)
@@ -198,3 +187,9 @@ estruturar e subir dados na BD.
 - [Infraestrutura](https://basedosdados.github.io/mais/colab_infrastructure/):
 
 Toda documentação de infraestrutura, sobretudo pacotes e pipelines.
+
+## Para adicionar depois:
+* Explicar melhor o que é o ambiente de staging e prod. Responsável - [Mauricio](https://github.com/mfagundes).
+* Subir metadados para o site 
+. Responsável -  [Mauricio](https://github.com/mfagundes).
+* Diferença entre table create e metadata create. Responsável - [Crislane](https://github.com/crislanealves).
