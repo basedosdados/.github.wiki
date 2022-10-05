@@ -11,7 +11,7 @@
 
 ## Reuniões:
 
-- Reunião semanal: Toda terça-feira, 18 horas. Tem o objetivo fazer informes e definir metas semanais. Ata disponível [aqui](https://docs.google.com/document/d/1V3iE_L7WscUCsIj-PGGz2Zz7ydmCVoE6DEHHQlVEe-k/edit#).
+- Reunião semanal: Toda segunda-feira, 17 horas. Tem o objetivo fazer informes e definir metas semanais. Ata disponível [aqui](https://docs.google.com/document/d/1V3iE_L7WscUCsIj-PGGz2Zz7ydmCVoE6DEHHQlVEe-k/edit#).
 
 - Daily: Segunda, Quarta e Quinta. Reuniões mais curtas para acompanhar o andamento de atividade e tirar bloqueios.
 
