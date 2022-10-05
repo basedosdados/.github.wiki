@@ -11,9 +11,7 @@
 
 ## Reuniões:
 
-- Reunião semanal: Toda segunda-feira, 17 horas. Tem o objetivo fazer informes e definir metas semanais. Ata disponível [aqui](https://docs.google.com/document/d/1V3iE_L7WscUCsIj-PGGz2Zz7ydmCVoE6DEHHQlVEe-k/edit#).
-
-- Daily: Segunda, Quarta e Quinta. Reuniões mais curtas para acompanhar o andamento de atividade e tirar bloqueios.
+- Reunião semanal: Toda segunda-feira, 17 horas. Tem o objetivo fazer informes e definir metas semanais.
 
 - Check-ins: acontecem uma vez por semana, de forma individual, de acordo com a disponibilidade do analista.
 
