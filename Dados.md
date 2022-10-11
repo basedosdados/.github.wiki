@@ -82,10 +82,10 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
      * Verifique se `spacial_coverage` está preenchido corretamente (formato padronizado).
      * Verifique se `observation_level` está preenchido corretamente (formato padronizado).
      * Quase todos os campos são de preenchimento obrigatório. Campos não obrigatórios: 
-          - partner_organization
-          - raw_files_url
-          - auxiliary_files_url
-          - architecture_url
+          - `partner_organization`
+          - `raw_files_url`
+          - `auxiliary_files_url`
+          - `architecture_url`
      * Se tratando de **metadados de colunas** os campos que podem ficar vazios quando necessário são: `directory_column`, `measurement_unit` e `observations`.
 
 * `publish.sql`:
