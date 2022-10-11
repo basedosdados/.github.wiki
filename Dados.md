@@ -69,28 +69,30 @@ Depois de estar tudo certo na tabela de arquitetura, passamos para o BigQuery. M
 
 **Passo 3. Pull Request**:
 
-A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_config`
+A correção de PR's se dá em 3 tipos de arquivos `table_config`, `dataset_config` e `publish.sql`
 
 * `dataset_config`: 
      * Todos os campos do `dataset_config.yaml` devem estar preenchidos com exceção do `metadata_modified`, que é vazio quando a base é nova no datalake. 
-     * Se a base já estiver em produção, o `metadata_modified` deve ser igual ao registrado no banco de produção.
-     * O nome do conjunto deve estar padronizado de acordo com o nosso [Manual de estilo](https://basedosdados.github.io/mais/style_data/) ? 
+     * Se a base já estiver em produção, o `metadata_modified` deve ser igual ao registrado no banco de **produção** (importante prestar atenção aqui já que esse campo tem valores diferentes para staging e produção). 
+     * O nome do conjunto deve estar padronizado de acordo com o nosso [Manual de estilo](https://basedosdados.github.io/mais/style_data/) 
      * A descrição deve estar clara para um usuário leigo.
      * A organização do dataset já deve existir na nossa [lista de organizações](https://basedosdados.org/api/3/action/organization_list)
 
 * `table_config`: 
-     * Verifique se `spacial_coverage` está preenchido corretamente (formato padronizado).
-     * Verifique se `observation_level` está preenchido corretamente (formato padronizado).
-     * Quase todos os campos são de preenchimento obrigatório. Campos não obrigatórios: 
+     * O campo `spacial_coverage` deve estar no formato padronizado.
+     * O campo `observation_level` deve estar no formato padronizado.
+     * Quase todos os campos devem estar preenchidos. Os campos não obrigatórios são: 
           - `partner_organization`
           - `raw_files_url`
           - `auxiliary_files_url`
           - `architecture_url`
      * Se tratando de **metadados de colunas** os campos que podem ficar vazios quando necessário são: `directory_column`, `measurement_unit` e `observations`.
+     * Se a base já estiver em produção, o `metadata_modified` deve ser igual ao registrado no banco de **produção** (importante prestar atenção aqui já que esse campo tem valores diferentes para staging e produção). 
+     * Caso a base esteja sendo criada pela primeira vez o `metadata_modified` deve estar vazio.
 
 * `publish.sql`:
      * Verifique se os tipos estão corretos.
-     * Verifique se todas as colunas estão aparecendo.
+     * Verifique se o número e nome das colunas estão iguais no table_publish
 
 ## Dicas gerais (melhorar depois)
 
@@ -101,6 +103,10 @@ A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_con
 * Criar ou editar uma análise no Metabase.
 
 ## Links importantes
+
+- [Manual de estilo] (https://basedosdados.github.io/mais/style_data/)
+
+Toda documentação de como nomear e organizar nossos metadados.
 
 - [Colaboração de dados](https://basedosdados.github.io/mais/colab_data/)
 
@@ -116,3 +122,5 @@ Toda documentação de infraestrutura, sobretudo pacotes e pipelines.
 * Subir metadados para o site 
 . Responsável -  [Mauricio](https://github.com/mfagundes).
 * Diferença entre table create e metadata create. Responsável - [Crislane](https://github.com/crislanealves).
+
+***
