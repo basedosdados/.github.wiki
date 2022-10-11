@@ -72,15 +72,20 @@ Depois de estar tudo certo na tabela de arquitetura, passamos para o BigQuery. M
 A correção de PR's se dá em 2 tipos de arquivos `table_config` e `dataset_config`
 
 * `dataset_config`: 
-     * Verificar se todos os campos do `dataset_config.yaml` estão preenchidos, nenhum dos campos desse arquivo podem ficar vazios. A única exceção é o `metadata_modified`, que é vazio quando a base é nova no datalake. 
-     * Se a base já estiver em produção, verificar se o `metadata_modified` está igual ao registrado no banco de produção.
-     * Verificar se o nome do conjunto está padronizado de acordo com o nosso [Manual de estilo](https://basedosdados.github.io/mais/style_data/) ? 
-     * Verificar se a descrição está clara para um usuário leigo.
+     * Todos os campos do `dataset_config.yaml` devem estar preenchidos com exceção do `metadata_modified`, que é vazio quando a base é nova no datalake. 
+     * Se a base já estiver em produção, o `metadata_modified` deve ser igual ao registrado no banco de produção.
+     * O nome do conjunto deve estar padronizado de acordo com o nosso [Manual de estilo](https://basedosdados.github.io/mais/style_data/) ? 
+     * A descrição deve estar clara para um usuário leigo.
+     * A organização do dataset já deve existir na nossa [lista de organizações](https://basedosdados.org/api/3/action/organization_list)
 
 * `table_config`: 
-     * Verifique se `spacial_coverage` está preenchido corretamente.
-     * Verifique se `observation_level` está preenchido corretamente.
-     * Quase todos os campos são de preenchimento obrigatório.
+     * Verifique se `spacial_coverage` está preenchido corretamente (formato padronizado).
+     * Verifique se `observation_level` está preenchido corretamente (formato padronizado).
+     * Quase todos os campos são de preenchimento obrigatório. Campos não obrigatórios: 
+          - partner_organization
+          - raw_files_url
+          - auxiliary_files_url
+          - architecture_url
      * Se tratando de **metadados de colunas** os campos que podem ficar vazios quando necessário são: `directory_column`, `measurement_unit` e `observations`.
 
 * `publish.sql`:
