@@ -51,6 +51,9 @@ A pasta [Dados](https://drive.google.com/drive/u/0/folders/1GuijGBtDSt1ia42p_LeK
 
 - Nossa [API](https://basedosdados.org/openapi) deve ser ponto focal para time de analistas e de engenheiros de dados.
 
+## Fluxo de processos com clientes
+![fluxo-de-trabalho](https://user-images.githubusercontent.com/100051996/196168759-7cdb1e64-9049-4f26-84d4-7716bea0c4e4.png)
+
 ## Como fazer code review
 
 A revisão de bases antes da aprovação é uma das atividades mais simples e importantes no fluxo de dados. Hoje ela é dividida em alguns passos.
