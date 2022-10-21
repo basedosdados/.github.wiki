@@ -95,7 +95,7 @@ A correção de PR's se dá em 3 tipos de arquivos `table_config`, `dataset_conf
 
 * `publish.sql`:
      * Verifique se os tipos estão corretos.
-     * Verifique se o número e nome das colunas estão iguais no table_publish
+     * Verifique se o número e nome das colunas estão iguais no table_config
 
 ## Dicas gerais (melhorar depois)
 
