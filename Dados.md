@@ -2,8 +2,8 @@
 
 ## Time:
 
-- [Gustavo Alcantara](https://github.com/gustavoalcantara): BD Core
-- [Arthur Gusmão](https://github.com/arthurfg): BD Core
+- [Gustavo Alcantara](https://github.com/gustavoalcantara): BD Core + Formação
+- [Arthur Gusmão](https://github.com/arthurfg): BD Core + Parlametria
 - [Gabrielle Carvalho](https://github.com/gabrielle-carv): Projeto República
 - [Ingrid de Sales Rabelo](https://github.com/IngridSRabelo): Projeto Lemann
 - [Lucas Moreira](https://github.com/lucasnascm) : Projeto Lemann
@@ -11,9 +11,9 @@
 
 ## Reuniões:
 
-- Reunião semanal: Toda segunda-feira, 17 horas. Tem o objetivo fazer informes e definir metas semanais.
-
-- Check-ins: acontecem uma vez por semana, de forma individual, de acordo com a disponibilidade do analista.
+- Reunião semanal: Toda segunda-feira, 17 horas. Tem o objetivo ser uma integração com os voluntários e trazer discussões mais amplas da área.
+- Check-ins: acontecem uma vez por semana, de forma individual com cada analista.
+- Daily's: Reuniões de 15 min que acontecem de terça a sexta às 14h para atualizar o status do trabalho.
 
 - Reunião Geral: Reunião geral da BD, acontece uma vez por mês com todas as áreas.
 
@@ -60,11 +60,17 @@ A revisão de bases antes da aprovação é uma das atividades mais simples e im
 
 **Passo 1. Tabela de Arquitetura**:
 
-É pela tabela de arquitetura que **começamos o processo de limpeza** da base e é por lá também que **começamos o processo de correção**. Fazemos isso basicamente por 2 principais motivos:
+É pela tabela de arquitetura que **começamos o processo de limpeza** da base e é por lá também que **começamos o processo de correção**. 
+Para corrigir a tabela de arquitetura devemos fazer um check se ela seguiu todos os passos conforme nosso [Manual de Estilo](https://basedosdados.github.io/mais/style_data/)
 
-1. Tentamos o máximo possível fazer com que os dados limpos estejam exatamente iguais ao formato encontrado no BigQuery e para isso acontecer a arquitetura já precisa estar no formato correto.
+Alguns erros comuns para ficar atento:
+* `name` com abreviações. Nosso padrão prevê que o nome seja o mais intuitivo, claro e extenso possível.
+* `biqquery_type` escrito com maiúsculas.
+* `description` com abreviações pouco claras. Sempre que possível escreva siglas por extenso no campo de descrição para que os usuários não precisem buscar para descobrir o que a coluna representa.
+* `covered_by_dictionary` é apenas `yes` quando os valores da coluna estarão mapeadas dentro do dicionário da tabela. Colunas que possuem diretório são preenchidas como `no`.
+* `directory_column` deve ser sempre preenchido para variáveis como `ano`, `mes`, `id_municipio` e `sigla_uf`.
+* `measurement_unit` deve ser preenchida para maioria das colunas que são do tipo `float64` ou `int64`.
 
-2. Algumas tabelas podem demorar mais de 4 horas para rodar ou ter mais de 100 colunas (ou os dois), entre outras coisas. 
 
 **Passo 2. BigQuery**:
 
@@ -107,7 +113,7 @@ A correção de PR's se dá em 3 tipos de arquivos `table_config`, `dataset_conf
 
 ## Links importantes
 
-- [Manual de estilo] (https://basedosdados.github.io/mais/style_data/)
+- [Manual de estilo](https://basedosdados.github.io/mais/style_data/)
 
 Toda documentação de como nomear e organizar nossos metadados.
 
