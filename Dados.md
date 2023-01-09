@@ -13,7 +13,7 @@
 
 - Reunião semanal: Toda segunda-feira, 17 horas. Tem o objetivo ser uma integração com os voluntários e trazer discussões mais amplas da área.
 - Check-ins: acontecem uma vez por semana, de forma individual com cada analista.
-- Daily's: Reuniões de 15 min que acontecem de terça a sexta às 14h para atualizar o status do trabalho.
+- Daily's: Reuniões de 15 min que acontecem de terça a sexta às 140h para atualizar o status do trabalho.
 
 - Reunião Geral: Reunião geral da BD, acontece uma vez por mês com todas as áreas.
 
