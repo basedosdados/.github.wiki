@@ -49,12 +49,37 @@ A pasta [Dados](https://drive.google.com/drive/u/0/folders/1GuijGBtDSt1ia42p_LeK
 
 ### API da BD:
 
-- Nossa [API](https://basedosdados.org/openapi) é muito importante para acessar as informações via código com o time de analistas e de engenheiros de dados.
+- Nossa [API](https://basedosdados.org/openapi) é muito importante para acessar as informações do CKAN (banco de dados que alimenta o site) pelo time de analistas e de engenheiros de dados.
+
+## Atividades dos analistas de dados
+### Ingestão de dados
+- Montar uma tabela de arquitetura 
+- Fazer códigos de tratamento em python
+- Preencher e corrigir metadados de tabela e conjuntos
+- Incluir uma nova base no site (Tocar o processo de subida do dado no BQ, publicar a tabela, abrir PR, corrigir o PR)
+- Construir pipelines
+
+### Manutenção de metadados no website
+- Usar API para fazer consultas a metadados
+- Incluir novos conjuntos de dados
+- Fazer correção de metadados do site
+
+### Análise de dados 
+- Montar painéis no metabase
+- Fazer consultas SQL
+- Fazer visualizações de dados
+
+### Comunidade
+- Apoiar voluntários no processo de subir bases 
+- Apoiar a comunidade solucionando dúvidas
+
+### Habilidades extras bacanas de ter
+- Web scraping
+- Técnicas em estatística avançada para projetos e clientes (projeções, clusterização, etc)
+- Fazer pedido LAI 
 
 ## Fluxo de processos com clientes
 ![fluxo-de-trabalho](https://user-images.githubusercontent.com/100051996/196168759-7cdb1e64-9049-4f26-84d4-7716bea0c4e4.png)
-
-## Atividades dos analistas de dados
 
 ## Como fazer code review
 
@@ -63,7 +88,7 @@ A revisão de bases antes da aprovação é uma das atividades mais simples e im
 **Passo 1. Tabela de Arquitetura**:
 
 É pela tabela de arquitetura que **começamos o processo de limpeza** da base e é por lá também que **começamos o processo de correção**. 
-Para corrigir a tabela de arquitetura devemos fazer um check se ela seguiu todos os passos conforme nosso [Manual de Estilo](https://basedosdados.github.io/mais/style_data/)
+Para corrigir a tabela de arquitetura devemos checar se ela seguiu todos os passos conforme nosso [Manual de Estilo](https://basedosdados.github.io/mais/style_data/)
 
 Alguns erros comuns para ficar atento:
 * `name` com abreviações. Nosso padrão prevê que o nome seja o mais intuitivo, claro e extenso possível.
