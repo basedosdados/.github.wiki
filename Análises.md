@@ -46,6 +46,15 @@
     * `economia_inflacao_ano_municipio`
     * `educacao_aprendizagem_ano_uf`
     * `sobrevida_financeira_bd_mes`
+* O nível de observação deve ser colocado na seguinte ordem:
+    1. Unidade temporal
+    2. Demais variáveis em ordem alfabética
+    3. Unidade espacial
+    * Exemplos
+        * `alfabetizacao_avaliacao_fluencia_ano_momento_rede_uf`
+        * `alfabetizacao_avaliacao_fluencia_ano_momento_perfil_rede_municipio`
+        * `alfabetizacao_avaliacao_fluencia_ano_momento_perfil_programa_municipio`
+
 * Para intervalos de algum ponto até hoje, usar o quantidade + unidade. E adicionar o sufixo `_<quantidade>_<unidade>` ao nome. (ver [documentação da SMTR-Rio](https://github.com/RJ-SMTR/maestro/wiki/Ontologia-de-nomea%C3%A7%C3%A3o-Datasets-e-Tabelas#2-tabelas-com-filtros-temporais-devem-ter-o-filtro-no-nome))
   * `<quantidade>` é um inteiro
   * `<unidade>` é uma entidade temporal:
