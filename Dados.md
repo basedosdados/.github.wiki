@@ -92,7 +92,7 @@ Para corrigir a tabela de arquitetura devemos checar se ela seguiu todos os pass
 
 Alguns erros comuns para ficar atento:
 * `name` com abreviações. Nosso padrão prevê que o nome seja o mais intuitivo, claro e extenso possível.
-* `biqquery_type` escrito com maiúsculas.
+* `biqquery_type` escrito com maiúsculas, o correto é tudo em minúsculo.
 * `description` com abreviações pouco claras. Sempre que possível escreva siglas por extenso no campo de descrição para que os usuários não precisem buscar para descobrir o que a coluna representa.
 * `covered_by_dictionary` é apenas `yes` quando os valores da coluna estarão mapeadas dentro do dicionário da tabela. Colunas que possuem diretório são preenchidas como `no`.
 * `directory_column` deve ser sempre preenchido para variáveis como `ano`, `mes`, `id_municipio` e `sigla_uf`.
